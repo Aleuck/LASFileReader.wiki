@@ -1,5 +1,7 @@
 Welcome to the LASFileReader wiki!
-## Classes
-[[LASFileReader]]
-
-[[LASFile]]
+## Examples
+    LASFile myLASFile = LASFileReader.open(filePath);
+    
+    
+    
+    
