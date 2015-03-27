@@ -1,4 +1,5 @@
-## LASFile implements [[LASFileInterface]]
+## Class
+LASFile implements [[LASFileInterface]]
 
 ### Methods
 * [[LASVersion]] getVersion()
