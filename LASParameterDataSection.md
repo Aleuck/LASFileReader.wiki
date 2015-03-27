@@ -1,4 +1,5 @@
-## LASParameterDataSection implements Iterable\<[[LASParameterDataLine]]\>
+## Class
+LASParameterDataSection implements Iterable\<[[LASParameterDataLine]]\>
 ### Methods
 * String getTitle()
 * Set<String> mnemonicSet()
