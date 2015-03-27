@@ -1,2 +1,2 @@
 ##Methods
-### [[LASFile]] open(Path filePath) throws IOException, Exception
+* [[LASFile]] open(Path filePath) throws IOException, Exception
